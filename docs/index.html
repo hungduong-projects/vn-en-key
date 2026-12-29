@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VN-EN Key: gõ tiếng Việt và tiếng Anh trong cùng một câu</title>
+<meta name="description" content="Bàn phím Telex miễn phí cho máy Mac.">
+<meta name="theme-color" content="#d02c17">
+<link rel="canonical" href="https://hungduong-projects.github.io/vn-en-key/">
+<link rel="alternate" hreflang="vi" href="https://hungduong-projects.github.io/vn-en-key/">
+<link rel="alternate" hreflang="en" href="https://hungduong-projects.github.io/vn-en-key/en/">
+<meta property="og:title" content="VN-EN Key: gõ tiếng Việt và tiếng Anh trong cùng một câu">
+<meta property="og:description" content="Bàn phím Telex miễn phí cho máy Mac.">
+<meta property="og:url" content="https://hungduong-projects.github.io/vn-en-key/">
+<meta property="og:image" content="https://hungduong-projects.github.io/vn-en-key/share-vi.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="modulepreload" href="vendor/three.js">
+<script type="module" src="site.js"></script>
+</head>
+<body>
+<canvas id="keyboard" aria-hidden="true"></canvas>
+<header>
+  <a class="name" href="./"><svg viewBox="0 0 38 28" aria-hidden="true"><rect width="38" height="28" rx="7"/><text x="19" y="20" text-anchor="middle">VI</text></svg>VN-EN Key</a>
+  <nav><a href="en/" lang="en" hreflang="en">English</a><a href="https://github.com/hungduong-projects/vn-en-key">GitHub</a></nav>
+</header>
+<main>
+  <section id="type">
+    <h1><span class="sr">Gõ tiếng Việt và tiếng Anh trong cùng một câu</span><span class="screen" aria-hidden="true"><span class="line" id="live" data-lines="[&quot;gox tieengs vieetj vaf english trong mootj caau &quot;, &quot;hoom nay ddi office awn pizza &quot;, &quot;toois nay deadline maf vaanx coffee &quot;, &quot;cuoois tuaanf netflix vowis pizza &quot;]"><span class="vi">gõ tiếng việt và</span> <span class="en">english</span> <span class="vi">trong một câu</span><span class="caret"></span></span></span></h1>
+    <div class="get">
+      <div class="try"><p>Gõ thử ngay trên trang này</p>
+      <button id="toggle" type="button" aria-pressed="false" aria-label="Dừng tự gõ" hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path class="pause" d="M4 3h4v14H4zM12 3h4v14h-4z"/><path class="go" d="M5 3l12 7-12 7z"/></svg></button></div>
+      <a class="button" href="https://github.com/hungduong-projects/vn-en-key/releases/latest/download/VN-EN-Key-Installer.zip">Tải cho Mac</a>
+      <p>Miễn phí, macOS 14 trở lên</p>
+    </div>
+  </section>
+  <section id="tones">
+    <h2>Năm phím, năm dấu</h2>
+    <ul class="tones">
+        <li class="tone" data-key="s"><b lang="vi">á</b> <kbd>S</kbd></li>
+        <li class="tone" data-key="f"><b lang="vi">à</b> <kbd>F</kbd></li>
+        <li class="tone" data-key="r"><b lang="vi">ả</b> <kbd>R</kbd></li>
+        <li class="tone" data-key="x"><b lang="vi">ã</b> <kbd>X</kbd></li>
+        <li class="tone" data-key="j"><b lang="vi">ạ</b> <kbd>J</kbd></li>
+    </ul>
+    <ul class="pairs">
+        <li>aa<b lang="vi">â</b></li>
+        <li>aw<b lang="vi">ă</b></li>
+        <li>ee<b lang="vi">ê</b></li>
+        <li>oo<b lang="vi">ô</b></li>
+        <li>ow<b lang="vi">ơ</b></li>
+        <li>uw<b lang="vi">ư</b></li>
+        <li>dd<b lang="vi">đ</b></li>
+    </ul>
+  </section>
+  <section id="same">
+    <h2>Cùng gõ t-h-i-s, nhưng nó hiểu cả câu</h2>
+    <p class="sr">what is this. tôi làm thí nghiệm.</p>
+    <div aria-hidden="true">
+      <div class="line" data-keys="what is this "><span class="en">what is this</span></div>
+      <div class="line" data-keys="tooi lafm this nghieemj "><span class="vi">tôi làm thí nghiệm</span></div>
+    </div>
+  </section>
+  <section id="install">
+    <h2>Cài đặt</h2>
+    <ol class="steps">
+        <li><span>Tải về rồi mở tệp.</span></li>
+        <li><span>Bấm đúp vào <span class="nb">Install VN-EN Key</span>, rồi bấm Cài đặt.</span></li>
+        <li><span>Đăng xuất rồi đăng nhập lại máy Mac một lần.</span></li>
+        <li><span>Nhấn phím Quả địa cầu để đổi bàn phím.</span></li>
+    </ol>
+    <div class="get">
+      <a class="button" href="https://github.com/hungduong-projects/vn-en-key/releases/latest/download/VN-EN-Key-Installer.zip">Tải cho Mac</a>
+      <p>Miễn phí, macOS 14 trở lên</p>
+    </div>
+    <p class="facts">Chữ bạn gõ không rời khỏi máy.</p>
+  </section>
+</main>
+<footer><a href="https://github.com/hungduong-projects/vn-en-key">Mã nguồn mở trên GitHub, giấy phép MIT</a><span>Hung Duong</span></footer>
+</body>
+</html>
